@@ -1,6 +1,6 @@
 git clone (下載連結網址html)
 
-git add -a (新增改版內容)
+git add -A (新增改版內容)
 
 git commit -m"new name"  (紀錄名稱)
 
